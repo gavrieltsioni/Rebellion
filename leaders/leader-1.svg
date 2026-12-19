@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <defs><clipPath id="frame"><circle cx="64" cy="64" r="60"/></clipPath></defs>
+  <g clip-path="url(#frame)" stroke="#3a2c16" stroke-width="3" stroke-linejoin="round" stroke-linecap="round">
+    <rect width="128" height="128" fill="#cdb488" stroke="none"/>
+    <circle cx="64" cy="46" r="58" fill="#e6d3ad" stroke="none"/>
+    <path d="M14 130 Q18 92 64 88 Q110 92 114 130 Z" fill="#9c7b4c"/>
+    <path d="M50 89 L64 110 L78 89" fill="#efe3c6"/>
+    <circle cx="88" cy="106" r="6" fill="#b5542f"/>
+    <rect x="56" y="74" width="16" height="16" fill="#e0a982"/>
+    <circle cx="64" cy="22" r="11" fill="#6b3f22"/>
+    <ellipse cx="64" cy="54" rx="29" ry="31" fill="#6b3f22"/>
+    <ellipse cx="64" cy="59" rx="21" ry="25" fill="#f0bf97"/>
+    <path d="M42 52 Q44 32 64 31 Q84 32 86 52 Q74 40 60 44 Q50 47 42 52 Z" fill="#6b3f22"/>
+    <path d="M51 53 L60 51 M68 51 L77 53" fill="none"/>
+    <circle cx="56" cy="61" r="2.6" fill="#2a1d10" stroke="none"/>
+    <circle cx="72" cy="61" r="2.6" fill="#2a1d10" stroke="none"/>
+    <path d="M57 73 Q64 78 71 73" fill="none"/>
+    <path d="M40 60 Q36 62 38 70" fill="none"/>
+    <circle cx="39" cy="71" r="3" fill="#3a2c16" stroke="none"/>
+  </g>
+  <circle cx="64" cy="64" r="60" fill="none" stroke="#3a2c16" stroke-width="4"/>
+</svg>

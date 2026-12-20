@@ -2,7 +2,7 @@
   <rect width="128" height="128" rx="12" fill="#2b3a6e"/>
   <circle cx="64" cy="52" r="50" fill="#3d5196"/>
   <g stroke="#131418" stroke-width="3" stroke-linejoin="round" stroke-linecap="round">
-    <rect x="58" y="12" width="6" height="84" fill="#c9a26a"/>
+    <rect x="58" y="12" width="6" height="84" fill="#7fbfc4"/>
     <path d="M64 16 L108 24 L96 36 L108 48 L64 46 Z" fill="#d9483b"/>
     <path d="M82 25 L84.5 30.5 L90 31 L86 35 L87 40.5 L82 37.5 L77 40.5 L78 35 L74 31 L79.5 30.5 Z" fill="#ffe27a" stroke-width="2"/>
     <circle cx="61" cy="11" r="4" fill="#ffe27a"/>

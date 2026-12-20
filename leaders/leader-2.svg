@@ -10,7 +10,7 @@
     <ellipse cx="64" cy="60" rx="21" ry="25" fill="#e8bf9f"/>
     <path d="M43 56 Q41 66 45 72 M85 56 Q87 66 83 72" fill="none" stroke="#8a8f99" stroke-width="5"/>
     <path d="M38 46 Q40 26 64 24 Q88 26 90 46 Z" fill="#40434a"/>
-    <path d="M34 48 Q64 38 94 48 L92 53 Q64 45 36 53 Z" fill="#26282d"/>
+    <path d="M34 48 Q64 38 94 48 L92 53 Q64 45 36 53 Z" fill="#6e0d16"/>
     <rect x="58" y="30" width="12" height="8" fill="#b83a3a"/>
     <path d="M50 60 L60 63 M68 63 L78 60" fill="none"/>
     <circle cx="56" cy="66" r="2.4" fill="#131418" stroke="none"/>

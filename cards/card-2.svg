@@ -6,7 +6,7 @@
     <rect x="58" y="22" width="12" height="12" fill="#b83a3a"/>
     <path d="M64 22 L64 10" fill="none"/>
     <path d="M18 70 L110 70 L110 80 L18 80 Z" fill="#555a64"/>
-    <path d="M56 80 L56 64 Q64 56 72 64 L72 80 Z" fill="#26282d"/>
+    <path d="M56 80 L56 64 Q64 56 72 64 L72 80 Z" fill="#6e0d16"/>
     <rect x="30" y="58" width="8" height="6" fill="#ffe27a"/>
     <rect x="90" y="58" width="8" height="6" fill="#ffe27a"/>
     <path d="M14 126 Q14 102 30 100 Q46 102 46 126 Z" fill="#40434a"/>
